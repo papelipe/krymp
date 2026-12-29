@@ -1,0 +1,17 @@
+diff --git a/tools/CMakeLists.txt b/tools/CMakeLists.txt
+index 509a28b..d8ab655 100644
+--- a/tools/CMakeLists.txt
++++ b/tools/CMakeLists.txt
+@@ -92,10 +92,12 @@ endif()  # JPEGLI_ENABLE_TOOLS
+ if(JPEGLI_ENABLE_DEVTOOLS)
+   list(APPEND INTERNAL_TOOL_BINARIES
+     ssimulacra2
++    butteraugli_main
+   )
+ 
+   add_executable(ssimulacra2 ssimulacra2_main.cc ssimulacra2.cc)
+   target_link_libraries(ssimulacra2 jpegli_gauss_blur)
++  add_executable(butteraugli_main butteraugli_main.cc)
+ 
+   list(APPEND FUZZER_CORPUS_BINARIES jpegli_dec_fuzzer_corpus)
+   add_executable(jpegli_dec_fuzzer_corpus jpegli_dec_fuzzer_corpus.cc)

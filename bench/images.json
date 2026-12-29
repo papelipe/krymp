@@ -1,0 +1,196 @@
+{
+ "source": "https://storage.googleapis.com/hdrplusdata/20171106_subset/gallery_20171023/",
+ "licence": "HDR+ Burst Photography Dataset by Google, CC BY-SA",
+ "sealed": [
+  {
+   "name": "p00",
+   "file": "0543_20150918_175650_498.jpg",
+   "long_side": 800,
+   "sha256": "c0f1f3f686e041d0bdc83746cde945410afef63c1edd9dc404078d39a6ae5eb2"
+  },
+  {
+   "name": "p01",
+   "file": "5066_20151225_152852_273.jpg",
+   "long_side": 800,
+   "sha256": "c56ccb9e175a36307963da05df24602a4b20c18777e6c8b4a15d7d6e275dd110"
+  },
+  {
+   "name": "p02",
+   "file": "9bf4_20150824_210544_967.jpg",
+   "long_side": 800,
+   "sha256": "ea16c63b914b35c2dbf6a33db5814b3d5996ea502e8c94a6dbd7d8bbec1725f0"
+  },
+  {
+   "name": "p03",
+   "file": "J6ZC_20150408_183238_027.jpg",
+   "long_side": 800,
+   "sha256": "71cf0a1399c08cbd95834a46a36989a57bf10ae51c10a53d9590e3b0dbab5778"
+  },
+  {
+   "name": "p04",
+   "file": "0382_20150913_115214_654.jpg",
+   "long_side": 800,
+   "sha256": "f3bb8fd36684e1cba6946bf159a188d22a21bf2ce483aa678b671e2a2960e45d"
+  },
+  {
+   "name": "p05",
+   "file": "33TJ_20150810_140637_256.jpg",
+   "long_side": 800,
+   "sha256": "ce9489f85b94460a32a24fb0cc8bcda00194df8c69941009241d3440fdecbba7"
+  },
+  {
+   "name": "p06",
+   "file": "6G7M_20150307_164205_458.jpg",
+   "long_side": 800,
+   "sha256": "66e03b725ed97a1900f3b583e134ba3e57840408472ebea8f5954e7be3d9307f"
+  },
+  {
+   "name": "p07",
+   "file": "6G7M_20150415_185322_439.jpg",
+   "long_side": 800,
+   "sha256": "36645f1820ef1702479346834450f0fb2e7be8839ab740af33410f880c52b912"
+  },
+  {
+   "name": "p08",
+   "file": "6G7M_20150321_151956_104.jpg",
+   "long_side": 800,
+   "sha256": "56f0ce5d5f125354b5e68b450b062e8fc4499342a57b8e41c3bc0e37d5f05685"
+  },
+  {
+   "name": "p09",
+   "file": "33TJ_20150820_174443_599.jpg",
+   "long_side": 800,
+   "sha256": "f8d95ddcd3d1b9cfb995996ef7cdb9f319f07bad2369da12869aaf5431ab35c4"
+  },
+  {
+   "name": "p10",
+   "file": "0006_20160727_185921_651.jpg",
+   "long_side": 800,
+   "sha256": "296bc53f000951f46f534b550b15de1afbbb8127d61e69651044d75cbeecd3c8"
+  },
+  {
+   "name": "p11",
+   "file": "0218_20141102_112123_601.jpg",
+   "long_side": 800,
+   "sha256": "a91704531103092420fca67f797efc43295304978d349ad19262ecf334287a16"
+  },
+  {
+   "name": "p12",
+   "file": "0543_20150918_131451_875.jpg",
+   "long_side": 1600,
+   "sha256": "3df334695c19877af2895baad05fc472640fb9c785b1c024062f280d7fc722be"
+  },
+  {
+   "name": "p13",
+   "file": "47L8_20150701_154636_066.jpg",
+   "long_side": 1600,
+   "sha256": "c4fac4e4e8d5aab48b7ad70e29d7376d18750f74d67bbb03dfa6e2b474c4ecb9"
+  },
+  {
+   "name": "p14",
+   "file": "0382_20150912_131056_666.jpg",
+   "long_side": 1600,
+   "sha256": "05098f70a126bc2a6830b983f6daa3c2e216891dd02cce50b14763237f84ac7e"
+  },
+  {
+   "name": "p15",
+   "file": "6G7M_20150328_170747_463.jpg",
+   "long_side": 1600,
+   "sha256": "dbd990e296ba55abef14771723cd7e9e1ac776f7152115a4e8ce60679d9a4720"
+  },
+  {
+   "name": "p16",
+   "file": "0009_20160702_154921_383.jpg",
+   "long_side": 1600,
+   "sha256": "49ff22d77c7a44257ad81015928eebd68838594e178cb30244bacb7325b7f8af"
+  },
+  {
+   "name": "p18",
+   "file": "4WBR_20150516_120057_166.jpg",
+   "long_side": 1600,
+   "sha256": "7bab441fd9052a4667e83da1bff771692c817092275140612684a55926fc8667"
+  },
+  {
+   "name": "p19",
+   "file": "33TJ_20150722_171315_319.jpg",
+   "long_side": 1600,
+   "sha256": "29a485e7549225253a5b8d02383794b11e55458c0905e961c8e916d107b38488"
+  },
+  {
+   "name": "p20",
+   "file": "33TJ_20150625_053111_880.jpg",
+   "long_side": 1600,
+   "sha256": "7bcb7cfb5cdc55bd2844417ed399e4e1352d015ff983bf96f3ea7ebfd807cc56"
+  },
+  {
+   "name": "p21",
+   "file": "0543_20150918_191324_709.jpg",
+   "long_side": 1600,
+   "sha256": "91b9427a288997df46ac9709d833ee59c6c9a5eb04aeb568a52dc35b4919aeb9"
+  },
+  {
+   "name": "p22",
+   "file": "33TJ_20150612_193954_263.jpg",
+   "long_side": 1600,
+   "sha256": "c8da51f95319b8830e63e470e7464e706d0e17d5b687d6fecd9978c1395ef260"
+  },
+  {
+   "name": "p23",
+   "file": "6G7M_20150403_175442_492.jpg",
+   "long_side": 1600,
+   "sha256": "dfd3f378341b1c579572cf8ebc9b5ac54028a6135b776371ec9c0cc7b3b146f1"
+  }
+ ],
+ "dev": [
+  {
+   "name": "hdr0",
+   "file": "0006_20160722_115157_431.jpg",
+   "long_side": 800,
+   "sha256": "51f155fc0565ba81669e2b931bd0231c29e76d2c1ab00dec2e7069ab1452c94d"
+  },
+  {
+   "name": "hdr1",
+   "file": "0382_20150912_125455_388.jpg",
+   "long_side": 800,
+   "sha256": "7ac95941227a4f08593ba92179260c6b88226dbdffb077d02b5be744f01999d6"
+  },
+  {
+   "name": "hdr2",
+   "file": "33TJ_20150615_050210_628.jpg",
+   "long_side": 800,
+   "sha256": "38555a6582f199de08858e96daf18111f0a48a57d8a005b542059a70c89e7b33"
+  },
+  {
+   "name": "hdr3",
+   "file": "47L8_20150630_191231_508.jpg",
+   "long_side": 800,
+   "sha256": "13bf32f90403c450b0ad3cfab4398a317eef5e900434fbdc1fa274cab278c018"
+  },
+  {
+   "name": "hdr4",
+   "file": "5a9e_20150328_160520_398.jpg",
+   "long_side": 800,
+   "sha256": "f8cb1822254f587b6081d679e392f1ef48f427b7343b36f27933e49377c3d96f"
+  },
+  {
+   "name": "hdr5",
+   "file": "6G7M_20150404_130348_582.jpg",
+   "long_side": 800,
+   "sha256": "62802a7496ad8520052b8c468e8409d752dc75e75767b3a6cae600867af37685"
+  }
+ ],
+ "kodak": {
+  "repo": "https://github.com/MohamedBakrAli/Kodak-Lossless-True-Color-Image-Suite",
+  "commit": "dd2e1105fe8d9afe1120cd7e4c0e5e41f509a81b",
+  "files": [
+   "PhotoCD_PCD0992/01.png",
+   "PhotoCD_PCD0992/04.png",
+   "PhotoCD_PCD0992/07.png",
+   "PhotoCD_PCD0992/10.png",
+   "PhotoCD_PCD0992/13.png",
+   "PhotoCD_PCD0992/16.png",
+   "PhotoCD_PCD0992/19.png",
+   "PhotoCD_PCD0992/22.png"
+  ]
+ }
+}

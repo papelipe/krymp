@@ -27,4 +27,4 @@ for f in range(32):
     q = lambda n: (n + 256) // 512 if n >= 0 else -((-n + 256) // 512)   # 128 * n / 65536
     a, b, d = q(-1024 * f + 64 * f * f - f ** 3), q(65536 - 160 * f * f + 3 * f ** 3), q(-32 * f * f + f ** 3); C += [a, b, 128 - a - b - d, d]
 emit('i16', 'cubicT', C, 'Catmull-Rom filter at 1/32 sample positions, four taps each, sum 128', 16)
-open(__file__.replace('gen_tables.py', 'tables.h'), 'w').write('\n'.join(out) + '\n')
+open(__import__('os').path.dirname(__import__('os').path.abspath(__file__)) + '/../src/tables.h', 'w').write('\n'.join(out) + '\n')

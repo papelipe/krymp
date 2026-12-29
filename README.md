@@ -22,6 +22,8 @@ Average size difference between Krymp and AVIF at equal quality, by three metric
 
 AVIF is libaom, 10-bit 4:4:4, at speed 2 for photos and at its slowest speed for screenshots. On the 12 smallest photos AVIF was also run at its slowest speed, and Krymp stayed 14 % ahead. Raw numbers are in [results/sealed_test](results/sealed_test).
 
+**Repeat it yourself:** [bench/README.md](bench/README.md) shows how to rerun the photo test, or test your own images. The web pages in the screenshots cannot be shared, so that part can only be repeated with your own.
+
 ## See the difference
 
 Details at three times normal size. The AVIF and JPEG files are never smaller than the Krymp file. The score is SSIMULACRA2, where 100 is identical to the original.
@@ -62,6 +64,11 @@ The full description is in [docs/FORMAT.md](docs/FORMAT.md).
 
 Input is 8-bit binary PPM (P6).
 
+Run the tests (needs NumPy and Pillow, which `bench/setup.sh` installs):
+
+    bench/work/venv/bin/python tests/check_robust.py
+    PYTHON=$PWD/bench/work/venv/bin/python bash tests/check_builds.sh
+
 ## Limits
 
 - **Speed:** on one core, a 1.9 megapixel photo takes 5 to 9 seconds to encode at default effort. Decoding takes 0.1 to 0.2 seconds, about three times as long as 10-bit AVIF.
@@ -73,14 +80,15 @@ Input is 8-bit binary PPM (P6).
 
 ## Contents
 
-- `src/`: encoder, decoder, tables and checks. `docs/FORMAT.md` describes the format, `docs/DEVELOPMENT.md` the decisions and ablations.
+- `src/`: encoder, decoder and tables. `docs/FORMAT.md` describes the format, `docs/DEVELOPMENT.md` the decisions and ablations.
 - `wasm/`: the WebAssembly decoder for the browser demo.
-- `results/sealed_test/`: raw results per codec and image. `krymp3` is the default, `krymp4` is effort 4, `krympold` is the first version. The test images are not included. `tools/photo_list.txt` names the photos in Google's HDR+ dataset.
-- `tools/`: the test scripts. They expect the original working folders and need path changes to run elsewhere.
-- `history/`: the first version with its own report. `metric_patch/` holds files adapted from google/jpegli, under that project's licence.
+- `results/sealed_test/`: raw results per codec and image. `krymp3` is the default, `krymp4` is effort 4, `krympold` is the first version. The screenshots are not included.
+- `bench/`: downloads the photos, builds the metrics and repeats the test.
+- `tests/`: round trips, damaged files and many compilers. `training/`: how the generated tables are made.
+- `history/`: the first version with its own report. Its scripts are kept for reference and do not run from here. `metric_patch/` holds files adapted from google/jpegli, under that project's licence.
 
 ## Licence
 
-The code is under the [MIT licence](LICENSE), except `history/first_version_src/metric_patch/`, which follows the licence of google/jpegli.
+The code is under the [MIT licence](LICENSE), except `bench/metrics/` and `history/first_version_src/metric_patch/`, which follow the licence of google/jpegli.
 
-The photos in `docs/images/` come from Google's [HDR+ Burst Photography Dataset](https://hdrplusdata.org/), CC BY-SA. They are scaled down, compressed and cropped, and those images are shared under the same licence. The coffee cup in `history/` is by Rachel Michetti, CC0.
+The photos in `docs/images/` come from Google's [HDR+ Burst Photography Dataset](https://hdrplusdata.org/), CC BY-SA. They are scaled down, compressed and cropped, and those images are shared under the same licence. The coffee cup in `tests/` and `history/` is by Rachel Michetti, CC0.

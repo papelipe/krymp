@@ -1,13 +1,13 @@
 # Krymp, merged version
 
-Percentages are BD-rate against the starting codec (`../base`), negative = smaller files. Order: SSIMULACRA2 / PSNR / Butteraugli, worst image in brackets.
+Percentages are BD-rate against the first version (`history/first_version_src`), negative = smaller files. Order: SSIMULACRA2 / PSNR / Butteraugli, worst image in brackets.
 Encoder noise: a tiny change flips decisions, so a quick run moves by about 0.4 and a full run by roughly 0.2.
 
 ## Files
 - `krymp.h` shared, `decoder.h`, `encoder.h`, `krymp.cpp` (command line). `screen.h`, `filters.h`, `grain.h` are part of the format. `screen_enc.h`, `encfilt.h` are encoder only.
-- `tables.h` from `gen_tables.py`. `priors.h` from `train.py`.
+- `tables.h` from `training/gen_tables.py`. `priors.h` from `training/train.py`.
 - `krymp`: release binary. `krymp_tune`: same source with -DTUNE, reads KRYMP_x variables, for example KRYMP_EFFORT=4. Output is the same otherwise.
-- `check_builds.sh`, `check_robust.py`, `times.sh`, `vf.sh`, `vs.sh`: the tests below. `ablation.log`: raw results.
+- `tests/check_builds.sh`, `tests/check_robust.py`: the tests below. The numbers below come from the development photos. The repository versions use two included images instead, so their file counts differ. `results/ablation.log`: raw results.
 
 ## Final numbers
 | Set | Effort | SSIMULACRA2 | PSNR | Butteraugli | encode | decode |

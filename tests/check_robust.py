@@ -1,11 +1,12 @@
 """Round trips at many sizes and damaged files, with an address + undefined behaviour sanitizer build.
-python check_robust.py"""
+check_robust.py [number of damaged files]. Needs g++ or clang++ (set CXX), numpy and Pillow."""
 import os, subprocess, random, tempfile, time, sys, numpy as np
-B = os.path.dirname(os.path.abspath(__file__)); D = B + '/../dev/'; S = B + '/../dev_screen/'; t = tempfile.mkdtemp(); X = t + '/k'
-subprocess.run(['g++', '-std=c++17', '-O1', '-g', '-DTUNE', '-fsanitize=address,undefined', '-fno-sanitize-recover=all', '-o', X, B + '/krymp.cpp'], check=True, stderr=subprocess.DEVNULL)
-def load(f): d = open(f, 'rb').read().split(b'\n', 3); w, h = map(int, d[1].split()); return np.frombuffer(d[3], np.uint8).reshape(h, w, 3)
+from PIL import Image
+B = os.path.dirname(os.path.abspath(__file__)); t = tempfile.mkdtemp(); X = t + '/k'
+subprocess.run([os.environ.get('CXX', 'g++'), '-std=c++17', '-O1', '-g', '-DTUNE', '-fsanitize=address,undefined', '-fno-sanitize-recover=all', '-o', X, B + '/../src/krymp.cpp'], check=True, stderr=subprocess.DEVNULL)
+def load(n): return np.asarray(Image.open(f'{B}/images/{n}.png').convert('RGB'))
 def save(f, a): open(f, 'wb').write(b'P6\n%d %d\n255\n' % (a.shape[1], a.shape[0]) + a.tobytes())
-P, U = load(D + 'kodim07.ppm'), load(S + 'uigraphic.ppm'); rnd = random.Random(1); n = 0; files = []
+P, U = load('coffee'), load('interface'); rnd = random.Random(1); n = 0; files = []
 sizes = [(w, h) for w in range(1, 10) for h in range(1, 10)] + [(1, 64), (64, 1), (1, 200), (200, 1), (63, 65), (65, 63), (64, 64), (127, 129), (33, 95), (130, 66), (257, 100), (15, 17), (17, 15), (31, 33), (100, 7)]
 for w, h in sizes:
     for im, scr in ((P, 0), (U, 1), (P, 1)):
@@ -20,8 +21,8 @@ for a in (noise, noise * 0, noise * 0 + 255, (noise > 127).astype(np.uint8) * 25
             save(t + '/a.ppm', a); k = f'{t}/{n}.k'; subprocess.run([X, 'enc', t + '/a.ppm', k, '-q', str(q), '-g', '1', '-r', t + '/r.ppm'], check=True, env=dict(os.environ, KRYMP_SCREEN=str(scr))); subprocess.run([X, 'dec', k, t + '/d.ppm'], check=True)
             assert open(t + '/r.ppm', 'rb').read() == open(t + '/d.ppm', 'rb').read(); files.append(k); n += 1
 print(n, 'round trips agree', flush=True)
-big = []
-for f, q in ((D + 'kodim13.ppm', 20), (D + 'kodim04.ppm', 50), (S + 'uigraphic.ppm', 30), (S + 'uigraphic.ppm', 60), (D + 'hdr1.ppm', 40)):
+save(t + '/coffee.ppm', P); save(t + '/interface.ppm', U); big = []
+for f, q in ((t + '/coffee.ppm', 20), (t + '/coffee.ppm', 50), (t + '/interface.ppm', 30), (t + '/interface.ppm', 60), (t + '/coffee.ppm', 40)):
     for g in (0, .8): k = f'{t}/b{len(big)}.k'; subprocess.run([X, 'enc', f, k, '-q', str(q), '-g', str(g), '-e', '1'], check=True); big.append(k)
 res = {}; slow = 0; N = int(sys.argv[1]) if len(sys.argv) > 1 else 400
 for i in range(N):

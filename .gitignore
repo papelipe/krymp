@@ -2,6 +2,8 @@ venv/
 data/
 ext/
 /krymp
-krymp_tune
+/krymp_tune
 __pycache__/
 wasm/build/
+bench/work/
+training/*.npz

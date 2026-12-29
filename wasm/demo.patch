@@ -1,0 +1,42 @@
+--- a/src/krymp.h
++++ b/src/krymp.h
+@@ -649,6 +649,7 @@
+ }
+ #include "screen.h"
+ // leaf syntax. For DEC also reconstructs (chroma parsing needs luma magnitudes only).
++static vector<i16> PP[3]; static vector<i16> LL;
+ template <int M> static void codeLeaf(Coder<M>& c, Frame& f, Leaf& L, int q, int dq) {
+   int szc = szClass(L.w, L.h);
+   if (f.screen) { codeTool(c, f, L); if (L.tool == T_PAL) { codePalette(c, f, L); if constexpr (M == DEC) paintPalette(f, L); updScr(f.ss, L); setMaps(f, L, dq); return; } }
+@@ -672,11 +673,14 @@
+       if (L.tool == T_IBC) copyPred(f, pl, L, pred);
+       else if (pl && L.cmode == CM_CFL) cflPred(&f.pl[0][L.y * f.W + L.x], f.W, L.w, L.h, dcVal(R, L.w, L.h), L.alpha[pl - 1], pred);
+       else predict(R, L.w, L.h, pl ? cmodeToMode(L.cmode, L.mode) : L.mode, pred);
++      if (PP[pl].size() != f.pl[pl].size()) PP[pl].assign(f.pl[pl].size(), 512); for (int j = 0; j < L.h; j++) for (int i = 0; i < L.w; i++) PP[pl][(L.y + j) * f.W + L.x + i] = pred[j * L.w + i];
+       reconstruct(L.lev[pl], pl, lw, lh, pl ? 0 : L.tx, planeStepQ(s, pl), pred, rec, f.W);
+     }
+   }
++  if (M == DEC) { int nz = 0; for (int p = 0; p < 3; p++) for (auto v : L.lev[p]) nz += v != 0; for (int v : {L.x, L.y, L.w, L.h, (int)L.mode, (int)L.tool, nz}) LL.push_back(v); }
+   setMaps(f, L, dq);
+ }
++
+ #include "filters.h"
+ #include "grain.h"
+ 
+--- a/src/decoder.h
++++ b/src/decoder.h
+@@ -1,6 +1,7 @@
+ // Krymp decoder. Uses integer arithmetic only.
+ #pragma once
+ #include "krymp.h"
++static vector<u8> predRGB;
+ static vector<u8> decode(const vector<u8>& d, int& w, int& h) {
+   Header hd; if (const char* e = getHeader(d, hd)) { fprintf(stderr, "%s\n", e); exit(1); }
+   w = hd.w; h = hd.h; int q = hd.q; initQM(q); Frame f(w, h); Model m; if (hd.screen) { f.screen = true; m.enableScreen(); }
+@@ -9,5 +10,5 @@
+   int db = 0; codeFilters(c, db); deblock(f, q, db);
+   if (hd.grain) { GrainParams g; g.init(f); codeGrain(c, g); applyGrain(f, g); }
+   if (c.over > 4) { fprintf(stderr, "damaged file\n"); exit(1); }
+-  return toRGB(f);
++  auto r = toRGB(f); for (int p = 0; p < 3; p++) f.pl[p] = PP[p]; predRGB = toRGB(f); return r;
+ }

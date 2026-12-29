@@ -1,0 +1,7 @@
+venv/
+data/
+ext/
+/krymp
+krymp_tune
+__pycache__/
+wasm/build/

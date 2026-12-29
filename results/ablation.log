@@ -1,0 +1,25 @@
+no-a10-e3 full dev ssim2 -2.03% (worst -0.59) psnr -1.92% (worst -0.65) butter -2.69% (worst -0.57) enc x0.31 dec x1.13
+no-a02-e3 full dev ssim2 -2.14% (worst -1.01) psnr -1.75% (worst -0.83) butter -2.04% (worst -1.21) enc x0.43 dec x1.03
+no-prior-e3 full dev ssim2 -1.71% (worst +0.36) psnr -1.94% (worst -0.36) butter -2.57% (worst -0.15) enc x0.44 dec x1.08
+no-psyM-e3 full dev ssim2 -2.76% (worst -0.33) psnr -3.16% (worst -2.01) butter -3.78% (worst -1.22) enc x0.40 dec x1.00
+topk3-e4 full dev ssim2 -3.59% (worst -2.05) psnr -3.54% (worst -2.22) butter -4.27% (worst -2.46) enc x0.82 dec x1.04
+no-a10-e4 full dev ssim2 -2.21% (worst -1.18) psnr -2.44% (worst -1.15) butter -3.21% (worst -0.79) enc x0.66 dec x1.02
+no-a05-e4 full dev ssim2 -1.90% (worst -0.70) psnr -1.58% (worst -0.80) butter -2.32% (worst -0.26) enc x0.66 dec x0.75
+final-e3 full a04/scr4 ssim2 -61.18% (worst -39.69) psnr -65.51% (worst -45.37) butter -58.37% (worst -30.40) enc x1.08 dec x0.69
+final-e4 full a04/scr4 ssim2 -61.46% (worst -40.62) psnr -65.64% (worst -45.83) butter -59.84% (worst -34.74) enc x1.56 dec x0.77
+no-a04-e3 full a04/scr4 ssim2 -6.01% (worst -2.69) psnr -3.37% (worst -1.35) butter -7.31% (worst -4.90) enc x0.76 dec x1.04
+no-pal-e3 full a04/scr4 ssim2 -45.04% (worst -19.30) psnr -44.81% (worst -15.76) butter -43.54% (worst -15.66) enc x0.86 dec x0.73
+no-ibc-e3 full a04/scr4 ssim2 -47.98% (worst -33.84) psnr -55.64% (worst -42.77) butter -46.51% (worst -30.42) enc x1.04 dec x1.03
+no-a10-e3 full a04/scr4 ssim2 -59.42% (worst -38.46) psnr -64.64% (worst -44.50) butter -58.31% (worst -33.40) enc x0.74 dec x0.72
+no-a02-e3 full a04/scr4 ssim2 -60.84% (worst -40.90) psnr -65.96% (worst -46.69) butter -59.18% (worst -35.82) enc x1.12 dec x0.69
+no-prior-e3 full a04/scr4 ssim2 -60.36% (worst -38.21) psnr -65.27% (worst -44.98) butter -59.27% (worst -33.50) enc x1.15 dec x0.76
+hold-e3 full a04/hold ssim2 -61.34% (worst -42.15) psnr -59.24% (worst -38.68) butter -61.86% (worst -43.97) enc x1.34 dec x0.98
+hold-e4 full a04/hold ssim2 -60.74% (worst -41.06) psnr -59.08% (worst -38.34) butter -61.91% (worst -43.98) enc x1.79 dec x0.85
+FINAL-default full dev ssim2 -3.18% (worst -1.62) psnr -3.01% (worst -1.98) butter -3.71% (worst -2.02) enc x0.40 dec x0.98
+  per image {'ssim2': {'hdr0': -3.5, 'hdr1': -1.6, 'hdr2': -3.3, 'hdr3': -3.9, 'hdr4': -3.5, 'hdr5': -2.8, 'kodim01': -3.4, 'kodim04': -3.7, 'kodim07': -4.5, 'kodim10': -2.1, 'kodim13': -1.6, 'kodim16': -4.6, 'kodim19': -3.1, 'kodim22': -2.8}, 'psnr': {'hdr0': -2.4, 'hdr1': -3.2, 'hdr2': -3.1, 'hdr3': -3.4, 'hdr4': -3.7, 'hdr5': -4.3, 'kodim01': -2.2, 'kodim04': -3.2, 'kodim07': -2.8, 'kodim10': -2.4, 'kodim13': -2.0, 'kodim16': -3.3, 'kodim19': -3.7, 'kodim22': -2.4}, 'butter': {'hdr0': -3.7, 'hdr1': -2.0, 'hdr2': -4.8, 'hdr3': -4.2, 'hdr4': -5.9, 'hdr5': -3.5, 'kodim01': -3.1, 'kodim04': -3.4, 'kodim07': -3.6, 'kodim10': -4.0, 'kodim13': -2.4, 'kodim16': -3.7, 'kodim19': -4.3, 'kodim22': -3.2}}
+FINAL-e4 full dev ssim2 -4.05% (worst -2.42) psnr -3.81% (worst -2.52) butter -4.79% (worst -2.32) enc x1.15 dec x1.03
+  per image {'ssim2': {'hdr0': -3.6, 'hdr1': -2.4, 'hdr2': -3.7, 'hdr3': -4.6, 'hdr4': -5.0, 'hdr5': -3.1, 'kodim01': -3.5, 'kodim04': -4.3, 'kodim07': -6.1, 'kodim10': -4.9, 'kodim13': -2.5, 'kodim16': -4.7, 'kodim19': -3.9, 'kodim22': -4.4}, 'psnr': {'hdr0': -3.1, 'hdr1': -4.2, 'hdr2': -4.2, 'hdr3': -3.9, 'hdr4': -4.4, 'hdr5': -5.2, 'kodim01': -2.6, 'kodim04': -4.1, 'kodim07': -4.2, 'kodim10': -3.7, 'kodim13': -2.5, 'kodim16': -3.7, 'kodim19': -4.6, 'kodim22': -2.9}, 'butter': {'hdr0': -4.8, 'hdr1': -2.3, 'hdr2': -6.1, 'hdr3': -4.9, 'hdr4': -6.7, 'hdr5': -4.8, 'kodim01': -3.1, 'kodim04': -4.9, 'kodim07': -5.5, 'kodim10': -6.1, 'kodim13': -3.0, 'kodim16': -4.0, 'kodim19': -5.9, 'kodim22': -5.1}}
+FINAL-default quick dev_screen ssim2 -67.68% (worst -67.68) psnr -73.74% (worst -73.74) enc x0.90 dec x0.52
+FINAL-e4 quick dev_screen ssim2 -67.22% (worst -67.22) psnr -73.62% (worst -73.62) enc x1.13 dec x0.53
+FINAL-default full a04/scr4 ssim2 -61.18% (worst -39.69) psnr -65.51% (worst -45.37) butter -58.37% (worst -30.40) enc x1.09 dec x0.67
+  per image {'ssim2': {'article': -62.6, 'code': -74.8, 'slide': -39.7, 'uigraphic': -67.7}, 'psnr': {'article': -63.3, 'code': -79.9, 'slide': -45.4, 'uigraphic': -73.5}, 'butter': {'article': -63.2, 'code': -71.9, 'slide': -30.4, 'uigraphic': -68.0}}

@@ -1,0 +1,185 @@
+{
+ "images": [
+  "kodim01",
+  "kodim04",
+  "kodim07",
+  "kodim10",
+  "kodim13",
+  "kodim16",
+  "kodim19",
+  "kodim22"
+ ],
+ "qs": [
+  16,
+  28,
+  40,
+  52,
+  64,
+  76
+ ],
+ "leave_one_out": [
+  {
+   "name": "full codec",
+   "bd": -50.54,
+   "low": -54.48,
+   "hi": -46.05,
+   "psnr": -49.67
+  },
+  {
+   "name": "no rectangular blocks",
+   "bd": -49.31,
+   "low": -53.23,
+   "hi": -44.83,
+   "psnr": -48.1
+  },
+  {
+   "name": "max block 16x16",
+   "bd": -50.07,
+   "low": -53.77,
+   "hi": -45.84,
+   "psnr": -49.1
+  },
+  {
+   "name": "fixed 8x8 blocks",
+   "bd": -45.23,
+   "low": -48.05,
+   "hi": -42.1,
+   "psnr": -43.1
+  },
+  {
+   "name": "no directional prediction (DC/planar only)",
+   "bd": -46.19,
+   "low": -49.96,
+   "hi": -41.91,
+   "psnr": -44.94
+  },
+  {
+   "name": "DC-only prediction",
+   "bd": -43.89,
+   "low": -47.56,
+   "hi": -39.72,
+   "psnr": -42.92
+  },
+  {
+   "name": "no DST transforms",
+   "bd": -48.95,
+   "low": -52.8,
+   "hi": -44.57,
+   "psnr": -48.03
+  },
+  {
+   "name": "no chroma-from-luma",
+   "bd": -50.31,
+   "low": -54.23,
+   "hi": -45.84,
+   "psnr": -49.28
+  },
+  {
+   "name": "no RDO quantisation",
+   "bd": -48.59,
+   "low": -52.51,
+   "hi": -44.11,
+   "psnr": -49.05
+  },
+  {
+   "name": "no context mixing (single context)",
+   "bd": -50.11,
+   "low": -54.02,
+   "hi": -45.65,
+   "psnr": -49.31
+  },
+  {
+   "name": "no trained priors",
+   "bd": -50.04,
+   "low": -53.89,
+   "hi": -45.64,
+   "psnr": -48.99
+  },
+  {
+   "name": "no adaptive quantisation",
+   "bd": -49.08,
+   "low": -53.09,
+   "hi": -44.58,
+   "psnr": -51.94
+  },
+  {
+   "name": "near-flat quant matrix",
+   "bd": -41.7,
+   "low": -44.41,
+   "hi": -38.88,
+   "psnr": -53.86
+  },
+  {
+   "name": "no deblocking",
+   "bd": -50.53,
+   "low": -54.42,
+   "hi": -46.09,
+   "psnr": -49.15
+  },
+  {
+   "name": "with directional post filter (tried, not used)",
+   "bd": -50.2,
+   "low": -54.15,
+   "hi": -45.68,
+   "psnr": -50.0
+  }
+ ],
+ "cumulative": [
+  {
+   "name": "8x8 DCT, DC prediction, adaptive arithmetic coding",
+   "bd": -9.36,
+   "low": -7.67,
+   "hi": -11.02,
+   "psnr": -35.61
+  },
+  {
+   "name": "+ variable blocks 4 to 64, rectangular",
+   "bd": -20.91,
+   "low": -22.07,
+   "hi": -19.6,
+   "psnr": -43.8
+  },
+  {
+   "name": "+ directional and planar prediction",
+   "bd": -29.78,
+   "low": -31.28,
+   "hi": -28.16,
+   "psnr": -50.76
+  },
+  {
+   "name": "+ DST transforms and chroma-from-luma",
+   "bd": -31.65,
+   "low": -33.12,
+   "hi": -30.09,
+   "psnr": -52.46
+  },
+  {
+   "name": "+ RDO quantisation",
+   "bd": -35.39,
+   "low": -37.34,
+   "hi": -33.35,
+   "psnr": -53.55
+  },
+  {
+   "name": "+ context mixing and trained priors",
+   "bd": -36.5,
+   "low": -38.76,
+   "hi": -34.2,
+   "psnr": -54.4
+  },
+  {
+   "name": "+ deblocking",
+   "bd": -37.04,
+   "low": -39.38,
+   "hi": -34.68,
+   "psnr": -55.07
+  },
+  {
+   "name": "+ quant matrix and adaptive quantisation (full)",
+   "bd": -50.54,
+   "low": -54.48,
+   "hi": -46.05,
+   "psnr": -49.67
+  }
+ ]
+}

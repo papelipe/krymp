@@ -1,0 +1,385 @@
+{
+ "selection_rule": "Before/after sets. Selection rule (mechanical for Kodak, held-out images only, by BD-rate vs libjpeg-turbo):\nworst Kodak image, the two Kodak images closest to the held-out median, best Kodak image, plus 'coffee' (product-like) and 'uigraphic' (text/graphics).",
+ "jpeg_encoder": "libjpeg-turbo, 4:2:0, optimised Huffman",
+ "heldout_kodak_median_bd_rate": -54.04,
+ "images": [
+  {
+   "image": "kodim18",
+   "width": 512,
+   "height": 768,
+   "why": "held-out Kodak image where we gain least",
+   "bd_rate_vs_jpeg": -42.62,
+   "original": {
+    "png": "kodim18_original.png",
+    "bytes_png": 789198,
+    "bytes_raw": 1179648
+   },
+   "same_quality": {
+    "jpeg": {
+     "file": "kodim18_samequality_jpeg.jpg",
+     "png": "kodim18_samequality_jpeg.png",
+     "quality_param": 69,
+     "bytes": 72182,
+     "bpp": 1.4685,
+     "ssimulacra2": 69.73,
+     "psnr": 31.95,
+     "msssim": 0.9923,
+     "butteraugli_3norm": 1.347
+    },
+    "ours": {
+     "file": "kodim18_samequality_ours.krymp",
+     "png": "kodim18_samequality_ours.png",
+     "quality_param": 51,
+     "bytes": 45888,
+     "bpp": 0.9336,
+     "ssimulacra2": 70.41,
+     "psnr": 32.34,
+     "msssim": 0.9906,
+     "butteraugli_3norm": 1.379
+    },
+    "size_change_percent": -36.4
+   },
+   "same_size": {
+    "jpeg": {
+     "file": "kodim18_samesize_jpeg.jpg",
+     "png": "kodim18_samesize_jpeg.png",
+     "quality_param": 10,
+     "bytes": 14931,
+     "bpp": 0.3038,
+     "ssimulacra2": -11.66,
+     "psnr": 25.2,
+     "msssim": 0.929,
+     "butteraugli_3norm": 3.919
+    },
+    "ours": {
+     "file": "kodim18_samesize_ours.krymp",
+     "png": "kodim18_samesize_ours.png",
+     "quality_param": 69,
+     "bytes": 14761,
+     "bpp": 0.3003,
+     "ssimulacra2": 34.57,
+     "psnr": 27.03,
+     "msssim": 0.9613,
+     "butteraugli_3norm": 2.883
+    },
+    "ssimulacra2_gain": 46.2,
+    "psnr_gain_db": 1.83
+   }
+  },
+  {
+   "image": "kodim02",
+   "width": 768,
+   "height": 512,
+   "why": "held-out Kodak image closest to the median gain",
+   "bd_rate_vs_jpeg": -53.98,
+   "original": {
+    "png": "kodim02_original.png",
+    "bytes_png": 621713,
+    "bytes_raw": 1179648
+   },
+   "same_quality": {
+    "jpeg": {
+     "file": "kodim02_samequality_jpeg.jpg",
+     "png": "kodim02_samequality_jpeg.png",
+     "quality_param": 76,
+     "bytes": 54378,
+     "bpp": 1.1063,
+     "ssimulacra2": 70.35,
+     "psnr": 35.0,
+     "msssim": 0.9912,
+     "butteraugli_3norm": 1.366
+    },
+    "ours": {
+     "file": "kodim02_samequality_ours.krymp",
+     "png": "kodim02_samequality_ours.png",
+     "quality_param": 48,
+     "bytes": 28612,
+     "bpp": 0.5821,
+     "ssimulacra2": 70.62,
+     "psnr": 35.64,
+     "msssim": 0.9873,
+     "butteraugli_3norm": 1.335
+    },
+    "size_change_percent": -47.4
+   },
+   "same_size": {
+    "jpeg": {
+     "file": "kodim02_samesize_jpeg.jpg",
+     "png": "kodim02_samesize_jpeg.png",
+     "quality_param": 21,
+     "bytes": 14586,
+     "bpp": 0.2968,
+     "ssimulacra2": 18.45,
+     "psnr": 30.23,
+     "msssim": 0.9541,
+     "butteraugli_3norm": 3.003
+    },
+    "ours": {
+     "file": "kodim02_samesize_ours.krymp",
+     "png": "kodim02_samesize_ours.png",
+     "quality_param": 57,
+     "bytes": 14397,
+     "bpp": 0.2929,
+     "ssimulacra2": 53.91,
+     "psnr": 33.25,
+     "msssim": 0.974,
+     "butteraugli_3norm": 1.891
+    },
+    "ssimulacra2_gain": 35.5,
+    "psnr_gain_db": 3.02
+   }
+  },
+  {
+   "image": "kodim21",
+   "width": 768,
+   "height": 512,
+   "why": "held-out Kodak image closest to the median gain",
+   "bd_rate_vs_jpeg": -54.1,
+   "original": {
+    "png": "kodim21_original.png",
+    "bytes_png": 680932,
+    "bytes_raw": 1179648
+   },
+   "same_quality": {
+    "jpeg": {
+     "file": "kodim21_samequality_jpeg.jpg",
+     "png": "kodim21_samequality_jpeg.png",
+     "quality_param": 67,
+     "bytes": 54183,
+     "bpp": 1.1024,
+     "ssimulacra2": 70.02,
+     "psnr": 32.89,
+     "msssim": 0.9924,
+     "butteraugli_3norm": 1.345
+    },
+    "ours": {
+     "file": "kodim21_samequality_ours.krymp",
+     "png": "kodim21_samequality_ours.png",
+     "quality_param": 52,
+     "bytes": 28429,
+     "bpp": 0.5784,
+     "ssimulacra2": 70.19,
+     "psnr": 32.49,
+     "msssim": 0.9906,
+     "butteraugli_3norm": 1.469
+    },
+    "size_change_percent": -47.5
+   },
+   "same_size": {
+    "jpeg": {
+     "file": "kodim21_samesize_jpeg.jpg",
+     "png": "kodim21_samesize_jpeg.png",
+     "quality_param": 12,
+     "bytes": 15204,
+     "bpp": 0.3093,
+     "ssimulacra2": -2.27,
+     "psnr": 26.83,
+     "msssim": 0.952,
+     "butteraugli_3norm": 3.542
+    },
+    "ours": {
+     "file": "kodim21_samesize_ours.krymp",
+     "png": "kodim21_samesize_ours.png",
+     "quality_param": 63,
+     "bytes": 14499,
+     "bpp": 0.295,
+     "ssimulacra2": 52.88,
+     "psnr": 29.28,
+     "msssim": 0.9804,
+     "butteraugli_3norm": 2.276
+    },
+    "ssimulacra2_gain": 55.2,
+    "psnr_gain_db": 2.45
+   }
+  },
+  {
+   "image": "kodim09",
+   "width": 512,
+   "height": 768,
+   "why": "held-out Kodak image where we gain most",
+   "bd_rate_vs_jpeg": -64.53,
+   "original": {
+    "png": "kodim09_original.png",
+    "bytes_png": 584511,
+    "bytes_raw": 1179648
+   },
+   "same_quality": {
+    "jpeg": {
+     "file": "kodim09_samequality_jpeg.jpg",
+     "png": "kodim09_samequality_jpeg.png",
+     "quality_param": 65,
+     "bytes": 36601,
+     "bpp": 0.7446,
+     "ssimulacra2": 70.3,
+     "psnr": 35.61,
+     "msssim": 0.9916,
+     "butteraugli_3norm": 1.309
+    },
+    "ours": {
+     "file": "kodim09_samequality_ours.krymp",
+     "png": "kodim09_samequality_ours.png",
+     "quality_param": 52,
+     "bytes": 15223,
+     "bpp": 0.3097,
+     "ssimulacra2": 70.78,
+     "psnr": 35.61,
+     "msssim": 0.9902,
+     "butteraugli_3norm": 1.429
+    },
+    "size_change_percent": -58.4
+   },
+   "same_size": {
+    "jpeg": {
+     "file": "kodim09_samesize_jpeg.jpg",
+     "png": "kodim09_samesize_jpeg.png",
+     "quality_param": 18,
+     "bytes": 14809,
+     "bpp": 0.3013,
+     "ssimulacra2": 23.38,
+     "psnr": 30.94,
+     "msssim": 0.969,
+     "butteraugli_3norm": 2.664
+    },
+    "ours": {
+     "file": "kodim09_samesize_ours.krymp",
+     "png": "kodim09_samesize_ours.png",
+     "quality_param": 53,
+     "bytes": 14352,
+     "bpp": 0.292,
+     "ssimulacra2": 69.81,
+     "psnr": 35.37,
+     "msssim": 0.9898,
+     "butteraugli_3norm": 1.474
+    },
+    "ssimulacra2_gain": 46.4,
+    "psnr_gain_db": 4.43
+   }
+  },
+  {
+   "image": "coffee",
+   "width": 600,
+   "height": 400,
+   "why": "product-like photo, chosen for its content",
+   "bd_rate_vs_jpeg": -55.22,
+   "original": {
+    "png": "coffee_original.png",
+    "bytes_png": 449225,
+    "bytes_raw": 720000
+   },
+   "same_quality": {
+    "jpeg": {
+     "file": "coffee_samequality_jpeg.jpg",
+     "png": "coffee_samequality_jpeg.png",
+     "quality_param": 71,
+     "bytes": 37605,
+     "bpp": 1.2535,
+     "ssimulacra2": 69.87,
+     "psnr": 32.04,
+     "msssim": 0.9939,
+     "butteraugli_3norm": 1.458
+    },
+    "ours": {
+     "file": "coffee_samequality_ours.krymp",
+     "png": "coffee_samequality_ours.png",
+     "quality_param": 51,
+     "bytes": 18001,
+     "bpp": 0.6,
+     "ssimulacra2": 70.15,
+     "psnr": 32.69,
+     "msssim": 0.9915,
+     "butteraugli_3norm": 1.412
+    },
+    "size_change_percent": -52.1
+   },
+   "same_size": {
+    "jpeg": {
+     "file": "coffee_samesize_jpeg.jpg",
+     "png": "coffee_samesize_jpeg.png",
+     "quality_param": 12,
+     "bytes": 8808,
+     "bpp": 0.2936,
+     "ssimulacra2": 6.92,
+     "psnr": 26.61,
+     "msssim": 0.945,
+     "butteraugli_3norm": 4.236
+    },
+    "ours": {
+     "file": "coffee_samesize_ours.krymp",
+     "png": "coffee_samesize_ours.png",
+     "quality_param": 63,
+     "bytes": 8608,
+     "bpp": 0.2869,
+     "ssimulacra2": 50.65,
+     "psnr": 29.9,
+     "msssim": 0.9781,
+     "butteraugli_3norm": 2.257
+    },
+    "ssimulacra2_gain": 43.7,
+    "psnr_gain_db": 3.29
+   }
+  },
+  {
+   "image": "uigraphic",
+   "width": 960,
+   "height": 640,
+   "why": "text and graphics, synthetic, chosen for its content",
+   "bd_rate_vs_jpeg": -77.9,
+   "original": {
+    "png": "uigraphic_original.png",
+    "bytes_png": 54331,
+    "bytes_raw": 1843200
+   },
+   "same_quality": {
+    "jpeg": {
+     "file": "uigraphic_samequality_jpeg.jpg",
+     "png": "uigraphic_samequality_jpeg.png",
+     "quality_param": 75,
+     "bytes": 62740,
+     "bpp": 0.8169,
+     "ssimulacra2": 70.02,
+     "psnr": 34.28,
+     "msssim": 0.998,
+     "butteraugli_3norm": 1.748
+    },
+    "ours": {
+     "file": "uigraphic_samequality_ours.krymp",
+     "png": "uigraphic_samequality_ours.png",
+     "quality_param": 59,
+     "bytes": 13581,
+     "bpp": 0.1768,
+     "ssimulacra2": 70.25,
+     "psnr": 35.26,
+     "msssim": 0.9968,
+     "butteraugli_3norm": 1.599
+    },
+    "size_change_percent": -78.4
+   },
+   "same_size": {
+    "jpeg": {
+     "file": "uigraphic_samesize_jpeg.jpg",
+     "png": "uigraphic_samesize_jpeg.png",
+     "quality_param": 15,
+     "bytes": 23526,
+     "bpp": 0.3063,
+     "ssimulacra2": 30.71,
+     "psnr": 27.24,
+     "msssim": 0.9834,
+     "butteraugli_3norm": 3.91
+    },
+    "ours": {
+     "file": "uigraphic_samesize_ours.krymp",
+     "png": "uigraphic_samesize_ours.png",
+     "quality_param": 44,
+     "bytes": 23185,
+     "bpp": 0.3019,
+     "ssimulacra2": 84.33,
+     "psnr": 42.57,
+     "msssim": 0.9994,
+     "butteraugli_3norm": 0.734
+    },
+    "ssimulacra2_gain": 53.6,
+    "psnr_gain_db": 15.33
+   }
+  }
+ ]
+}

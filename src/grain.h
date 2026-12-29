@@ -16,7 +16,8 @@ static void initGrain() {
   for (int i = 0; i < GT * GT; i++) w[i] = __builtin_popcount(ghash(i + 1)) - 16;
   for (int s = 0; s < GSH; s++) {
     u64 e = 0;
-    for (int y = 0; y < GT; y++) for (int x = 0; x < GT; x++) { int a = 0; for (int j = 0; j < 5; j++) for (int i = 0; i < 5; i++) a += K[s][j][i] * w[((y + j) % GT) * GT + (x + i) % GT]; o[y * GT + x] = a; e += (i64)a * a; }
+    // The row pointer matters: with the whole index in the inner loop, Apple clang 21 at -O2 and above computes wrong values.
+    for (int y = 0; y < GT; y++) for (int x = 0; x < GT; x++) { int a = 0; for (int j = 0; j < 5; j++) { const int* r = &w[((y + j) & (GT - 1)) * GT]; for (int i = 0; i < 5; i++) a += K[s][j][i] * r[(x + i) & (GT - 1)]; } o[y * GT + x] = a; e += (i64)a * a; }
     int sd = 1; while ((u64)sd * sd * GT * GT < e) sd++;
     for (int i = 0; i < GT * GT; i++) grainT[s][i] = (i16)max(-96, min(96, o[i] * 32 / sd));
   }
